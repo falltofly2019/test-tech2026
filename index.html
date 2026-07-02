@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>기.데.활.공 | 민관협력 공익활동 플랫폼</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter/Noto Sans KR Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+        .liquid-wave {
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 overflow-x-hidden selection:bg-emerald-200">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <span class="text-2xl font-black text-emerald-600 tracking-tight flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-emerald-500"></span>기.데.활.공
+                    </span>
+                    <span class="ml-3 px-2.5 py-0.5 text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 rounded-full hidden sm:inline-block">
+                        서울시공익활동지원센터
+                    </span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#intro" class="text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors">핵심 개념</a>
+                    <a href="#interactive-recipe" class="text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors">레시피 체험</a>
+                    <a href="#projects" class="text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors">혁신 프로젝트</a>
+                    <a href="#timeline" class="text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors">연간 로드맵</a>
+                    <a href="#impact" class="text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors">기대 효과</a>
+                </div>
+                <div class="flex items-center">
+                    <a href="#interactive-recipe" class="inline-flex items-center justify-center px-4 py-2 border border-emerald-500 text-sm font-bold rounded-xl text-emerald-600 bg-emerald-50 hover:bg-emerald-100 transition-all duration-150">
+                        플랫폼 체험하기
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden bg-white py-16 sm:py-24 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Area -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-sm font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500"></span> NEW! 사업 소개
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight">
+                        기술과 데이터로<br class="hidden sm:inline">
+                        <span class="text-emerald-600">
+                            사회를 바꾸는 공익활동
+                        </span>
+                    </h1>
+                    <p class="text-lg text-slate-600 font-normal leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        서울시공익활동지원센터의 기술·데이터 활용 공익활동 지원 프로그램 <strong>'기.데.활.공'</strong>을 소개합니다. 
+                        시민의 목소리와 행정의 파트너십을 완벽히 정렬하여 실질적인 사회 변화를 선도합니다.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                        <a href="#interactive-recipe" class="inline-flex items-center justify-center px-6 py-3.5 text-base font-bold rounded-2xl text-white bg-emerald-600 hover:bg-emerald-700 transition-all">
+                            레시피 믹싱 시작하기
+                        </a>
+                        <a href="#intro" class="inline-flex items-center justify-center px-6 py-3.5 border border-slate-200 bg-white text-base font-semibold rounded-2xl text-slate-700 hover:bg-slate-50 transition-all">
+                            핵심 개념 알아보기
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Graphic/Meme Interactive Showcase Link -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative bg-slate-50 p-6 rounded-3xl border border-slate-200 max-w-sm w-full animate-float">
+                        <div class="absolute -top-3 -right-3 bg-rose-500 text-white font-black px-3 py-1 text-xs rounded-lg transform rotate-6">
+                            체험하기!
+                        </div>
+                        <div class="bg-white rounded-2xl p-4 mb-4 border border-slate-200 flex justify-center items-center">
+                            <!-- Simple Flat Cartoon SVG Graphics -->
+                            <svg viewBox="0 0 200 150" class="w-full h-auto max-h-[160px]">
+                                <path d="M70,100 C70,60 130,60 130,100" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+                                <circle cx="85" cy="80" r="5" fill="#475569" />
+                                <circle cx="115" cy="80" r="5" fill="#475569" />
+                                <path d="M90,95 Q100,105 110,95" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+                                <!-- Bowl -->
+                                <path d="M40,110 L160,110 L145,140 L55,140 Z" fill="#F1F5F9" stroke="#475569" stroke-width="4" stroke-linejoin="round"/>
+                                <!-- Pouring effect pink -->
+                                <path d="M50,40 Q40,75 50,110" fill="none" stroke="#f43f5e" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+                                <!-- Spoons -->
+                                <path d="M150,85 L135,112" fill="none" stroke="#475569" stroke-width="3" />
+                                <circle cx="150" cy="85" r="7" fill="#10b981" />
+                            </svg>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="font-bold text-lg text-slate-900">공익활동 창조 레시피</h3>
+                            <p class="text-xs text-slate-500 mt-1">기술과 데이터, 시민참여, 민관협력을 섞으면 어떤 일이 일어날까요?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Interactive Recipe Simulator Section -->
+    <section id="interactive-recipe" class="py-20 bg-white relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight sm:text-4xl">
+                    🛠️ 직접 완성하는 '공익활동' 레시피!
+                </h2>
+                <p class="mt-4 text-lg text-slate-600">
+                    아래 버튼들을 클릭해 3가지 핵심 재료를 믹싱 보울에 넣어보세요. 완성 시 특별한 선물이 제공됩니다!
+                </p>
+            </div>
+
+            <!-- Recipe Mixing Board Card -->
+            <div class="bg-gradient-to-br from-slate-50 to-emerald-50/30 rounded-3xl border border-slate-200/80 p-6 sm:p-10 shadow-lg">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                    
+                    <!-- Left: Controls -->
+                    <div class="md:col-span-5 space-y-4">
+                        <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+                            <h4 class="font-bold text-slate-800 text-sm mb-2 flex items-center justify-between">
+                                <span>재료 1 : 기술 & 데이터</span>
+                                <span id="ing1-badge" class="text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full font-medium">대기 중</span>
+                            </h4>
+                            <p class="text-xs text-slate-500 mb-3">정보통신 기술 및 다양한 데이터를 와르르 쏟아 넣습니다.</p>
+                            <button id="btn-pour-tech" class="w-full py-2.5 px-4 rounded-xl font-semibold text-sm transition-all duration-200 bg-rose-500 hover:bg-rose-600 text-white shadow-sm flex items-center justify-center gap-1.5">
+                                🧪 와르르 쏟아붓기
+                            </button>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+                            <h4 class="font-bold text-slate-800 text-sm mb-2 flex items-center justify-between">
+                                <span>재료 2 : 시민참여</span>
+                                <span id="ing2-badge" class="text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full font-medium">0/5 스푼</span>
+                            </h4>
+                            <p class="text-xs text-slate-500 mb-3">적극적인 시민 참여를 정성스레 다섯 스푼 넣습니다.</p>
+                            <button id="btn-add-citizen" class="w-full py-2.5 px-4 rounded-xl font-semibold text-sm transition-all duration-200 bg-emerald-500 hover:bg-emerald-600 text-white shadow-sm flex items-center justify-center gap-1.5">
+                                🥄 한 스푼씩 넣기 (+1)
+                            </button>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+                            <h4 class="font-bold text-slate-800 text-sm mb-2 flex items-center justify-between">
+                                <span>재료 3 : 민관협력</span>
+                                <span id="ing3-badge" class="text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full font-medium">0/1 스푼</span>
+                            </h4>
+                            <p class="text-xs text-slate-500 mb-3">민간과 행정의 시너지를 위해 딱 한 스푼만 넣습니다.</p>
+                            <button id="btn-add-ppp" class="w-full py-2.5 px-4 rounded-xl font-semibold text-sm transition-all duration-200 bg-blue-500 hover:bg-blue-600 text-white shadow-sm flex items-center justify-center gap-1.5">
+                                🥄 마지막 한 스푼 넣기
+                            </button>
+                        </div>
+
+                        <button id="btn-reset-recipe" class="w-full py-2 px-4 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 font-semibold text-xs text-slate-500 transition-all flex items-center justify-center gap-1.5">
+                            🔄 처음부터 다시 만들기
+                        </button>
+                    </div>
+
+                    <!-- Right: Visualization of the Mixing Bowl -->
+                    <div class="md:col-span-7 flex flex-col items-center justify-center bg-white rounded-2xl border border-slate-200 p-6 min-h-[350px] relative overflow-hidden shadow-sm">
+                        <!-- Pouring Stream graphics -->
+                        <div id="pour-stream" class="absolute top-0 left-1/2 -translate-x-1/2 w-4 bg-rose-400 h-40 origin-top transform scale-y-0 transition-transform duration-300 rounded-b-full z-10"></div>
+                        
+                        <!-- Recipe Character Graphic representation -->
+                        <div class="w-full max-w-[240px] relative z-20">
+                            <!-- Simple SVG Avatar changes state based on progress -->
+                            <svg viewBox="0 0 200 220" class="w-full h-auto">
+                                <!-- Character (The Creator) -->
+                                <g id="creator-face">
+                                    <!-- Hair and head outline -->
+                                    <path d="M50,110 C40,50 160,50 150,110 C160,150 140,160 140,160 C140,160 110,130 100,130 C90,130 60,160 60,160 C60,160 40,150 50,110 Z" fill="#ffffff" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
+                                    <!-- Beard -->
+                                    <path d="M75,100 C75,160 125,160 125,100 Z" fill="#ffffff" stroke="#334155" stroke-width="4" />
+                                    <!-- Default Closed Eyes or Happy Eyes -->
+                                    <g id="eyes-default">
+                                        <line x1="85" y1="90" x2="95" y2="90" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+                                        <line x1="105" y1="90" x2="115" y2="90" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+                                    </g>
+                                    <g id="eyes-happy" class="hidden">
+                                        <circle cx="88" cy="90" r="4" fill="#334155" />
+                                        <circle cx="112" cy="90" r="4" fill="#334155" />
+                                        <path d="M96" />
+                                    </g>
+                                    <!-- Mouth -->
+                                    <path id="mouth-state" d="M95,100 L105,100" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" />
+                                </g>
+
+                                <!-- Mixing Bowl at the bottom -->
+                                <g transform="translate(0, 5)">
+                                    <!-- Back Bowl Layer -->
+                                    <path d="M30,160 L170,160 L150,210 L50,210 Z" fill="#f8fafc" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
+                                    
+                                    <!-- Liquid layers filled by buttons -->
+                                    <!-- Tech/Data Liquid (Pink) -->
+                                    <path id="liquid-tech" d="M35,175 L165,175 L158,195 L42,195 Z" fill="#f43f5e" class="liquid-wave opacity-0 transition-opacity duration-500" />
+                                    <!-- Citizen Liquid (Green Overlay) -->
+                                    <path id="liquid-citizen" d="M32,168 L168,168 L162,185 L38,185 Z" fill="#10b981" class="liquid-wave opacity-0 transition-opacity duration-500" />
+                                    <!-- PPP Liquid (Blue Overlay) -->
+                                    <path id="liquid-ppp" d="M31,163 L169,163 L166,173 L34,173 Z" fill="#3b82f6" class="liquid-wave opacity-0 transition-opacity duration-500" />
+
+                                    <!-- Front Bowl Layer with text '공익활동' -->
+                                    <path d="M30,160 L170,160 L150,210 L50,210 Z" fill="none" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
+                                    <text x="100" y="195" font-family="'Noto Sans KR'" font-weight="900" font-size="16" fill="#059669" text-anchor="middle">공익활동</text>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <!-- Completion message box -->
+                        <div id="recipe-complete-msg" class="mt-4 p-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-center hidden transform scale-95 transition-all duration-300">
+                            <p class="font-black text-base">🎉 기.데.활.공 레시피 완성! 🎉</p>
+                            <p class="text-xs opacity-90 mt-1">기술·데이터 + 시민참여 + 민관협력이 세상을 아름답게 혁신합니다.</p>
+                        </div>
+                        <div id="recipe-progress-msg" class="mt-4 text-xs font-semibold text-slate-500 text-center">
+                            재료를 믹싱 보울에 담아 공익활동을 창조해보세요!
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conceptual Definitions Section -->
+    <section id="intro" class="py-20 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight sm:text-4xl">
+                    💡 기.데.활.공 핵심 개념 파헤치기
+                </h2>
+                <p class="mt-4 text-lg text-slate-600">
+                    프로그램을 구성하고 지탱하는 5가지의 독립적이고 핵심적인 가치를 소개합니다.
+                </p>
+            </div>
+
+            <!-- Conceptual Cards Grid (5 Equal, Parallel Cards) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                
+                <!-- Card 1: 기술·데이터 활용 -->
+                <div class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-all duration-200 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-rose-50 flex items-center justify-center text-rose-500 mb-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-xl text-slate-900 mb-2">기술·데이터 활용</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">
+                            정보기술, 공공데이터, 사회에 숨겨진 다양한 디지털 정보 등을 효율적으로 수집 및 결합하여 사회 문제의 이면을 정밀하게 포착해 냅니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2: 시민참여 -->
+                <div class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-all duration-200 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-50 flex items-center justify-center text-emerald-500 mb-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.109A3.318 3.318 0 0111.5 22.5a3.318 3.318 0 01-3.5-3.263v-.11m0-1.002c-.5-.91-.786-1.957-.786-3.07V14M12 1.5a5.25 5.25 0 00-5.25 5.25v3a3 3 0 00-3 3v6.75a3 3 0 006 0v-6.75a3 3 0 00-3-3v-3a2.25 2.25 0 114.5 0v3a3 3 0 003 3v6.75a3 3 0 006 0v-6.75a3 3 0 00-3-3v-3A5.25 5.25 0 0012 1.5z" />
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-xl text-slate-900 mb-2">시민참여</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">
+                            문제 해결의 당사자인 시민들과 사회적 가치를 지향하는 활동가들이 주체로 서서 프로그램과 공익 자산 수집에 직접 나서서 의견을 제안합니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3: 공익활동 -->
+                <div class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-all duration-200 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-amber-50 flex items-center justify-center text-amber-500 mb-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.903 5.903 0 01-3.55-1.197m0 0A5.903 5.903 0 0112 18.72a5.903 5.903 0 01-2.45-.532m0 0A5.903 5.903 0 016 18.72m0-11.22c0-3.037 2.463-5.5 5.5-5.5s5.5 2.463 5.5 5.5v3.13a3.001 3.001 0 01-1.071 2.301l-1.329 1.096A3 3 0 0112 14.25a3 3 0 01-3.1-2.181l-1.329-1.096A3.001 3.001 0 016.5 8.63v-3.13z" />
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-xl text-slate-900 mb-2">공익활동</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">
+                            개인의 일회성 노력만으로는 극복하기 힘들었던 구조적인 사회 문제와 고통받는 복지 사각지대를 구제하고 돌보는 사회적 실천입니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4: 민관협력 -->
+                <div class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-all duration-200 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-500 mb-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-xl text-slate-900 mb-2">민관협력</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">
+                            서울시 행정 기관과 민간의 수많은 전문가, 풀뿌리 공익 단체, 소통하는 시민들이 대등한 파트너십을 이루어 영구적인 해결책을 조율합니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 5: 공익데이터 -->
+                <div class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-all duration-200 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-[#ECFDF5] flex items-center justify-center text-emerald-600 mb-5 border border-emerald-100">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5-3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-xl text-slate-900 mb-2">공익데이터</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">
+                            단순 정보 공개를 넘어, 사회 전체의 공익적 목적과 가치 창출을 위해 생산, 공유, 활용되는 공공재적 성격의 핵심 정보 자산입니다.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="projects" class="py-20 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-100 mb-2">
+                    REAL OUTCOMES
+                </span>
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight sm:text-4xl">
+                    🌟 시민과 함께 만드는 혁신 사례
+                </h2>
+                <p class="mt-4 text-base text-slate-600">
+                    실제 기술·데이터를 활용하여 실질적이고 정밀한 가치를 구축해 낸 서울시 리딩 프로젝트 현황입니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Project 1 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-8 flex flex-col justify-between hover:bg-slate-100/50 transition-all duration-150">
+                    <div>
+                        <div class="flex items-center gap-2 mb-4">
+                            <span class="px-2.5 py-1 bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold rounded-lg">자원순환</span>
+                            <span class="text-xs text-slate-500 font-medium">자원순환사회경제연구소 & 서울환경연합</span>
+                        </div>
+                        <h3 class="text-xl font-black text-slate-900 mb-3">
+                            &lt;서울수리수선 지도 - 고치맵&gt; 플랫폼
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                            기존에 찾기 힘들었던 우리 골목 수리점, 전문 수선 매장 정보들을 정밀 디지털 지도로 구축하여 '수리권(Right to Repair)'을 시민들에게 보장하고 쓰레기 없는 문화를 조성합니다.
+                        </p>
+                    </div>
+                    <div class="bg-white border border-slate-200 p-4 rounded-xl flex items-center justify-between text-xs text-slate-600 font-semibold">
+                        <span>#의제_활성화</span>
+                        <span>#수리수선지도_고치맵</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-8 flex flex-col justify-between hover:bg-slate-100/50 transition-all duration-150">
+                    <div>
+                        <div class="flex items-center gap-2 mb-4">
+                            <span class="px-2.5 py-1 bg-amber-50 border border-amber-200 text-amber-700 text-xs font-bold rounded-lg">AI 역기능 대응</span>
+                            <span class="text-xs text-slate-500 font-medium">잠재공간</span>
+                        </div>
+                        <h3 class="text-xl font-black text-slate-900 mb-3">
+                            AI 사건사고 유형 구성 및 데이터 수집
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                            빠르게 확산되는 AI 기술의 사회적 안전망 역할을 구축하기 위해, 주요 인공지능 관련 리스크 유형과 가짜뉴스, 권리 침해 사례들을 세밀히 카테고리화하여 아카이빙했습니다.
+                        </p>
+                    </div>
+                    <div class="bg-white border border-slate-200 p-4 rounded-xl flex items-center justify-between text-xs text-slate-600 font-semibold">
+                        <span>#AI_리스크_방지</span>
+                        <span>#신기술_부작용_수집</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-8 flex flex-col justify-between hover:bg-slate-100/50 transition-all duration-150">
+                    <div>
+                        <div class="flex items-center gap-2 mb-4">
+                            <span class="px-2.5 py-1 bg-sky-50 border border-sky-200 text-sky-700 text-xs font-bold rounded-lg">문화유산 보존</span>
+                            <span class="text-xs text-slate-500 font-medium">한국내셔널트러스트</span>
+                        </div>
+                        <h3 class="text-xl font-black text-slate-900 mb-3">
+                            전국 훼손 우려 문화유산 데이터 업데이트
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                            무분별한 개발과 보살핌 부재 속에 사라져 가는 소중한 자연 및 문화유산 실태를 크라우드 시민 참여 기반으로 수집하고, 정교하게 구조화하여 실시간 관리 대장을 마련했습니다.
+                        </p>
+                    </div>
+                    <div class="bg-white border border-slate-200 p-4 rounded-xl flex items-center justify-between text-xs text-slate-600 font-semibold">
+                        <span>#내셔널트러스트</span>
+                        <span>#지역유산_지킴이</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-8 flex flex-col justify-between hover:bg-slate-100/50 transition-all duration-150">
+                    <div>
+                        <div class="flex items-center gap-2 mb-4">
+                            <span class="px-2.5 py-1 bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-bold rounded-lg">배리어프리</span>
+                            <span class="text-xs text-slate-500 font-medium">한국문화예술접근성협회</span>
+                        </div>
+                        <h3 class="text-xl font-black text-slate-900 mb-3">
+                            장애인 문화공연시설 접근성 정보 수집
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                            휠체어 경사로 정보, 자막 및 점자 인프라 등 이동 취약 장애인이 신체 장벽 없이 누려야 할 핵심 문화 공간의 접근 실태 조사 결과를 지도형 공익 데이터로 환산 및 공유했습니다.
+                        </p>
+                    </div>
+                    <div class="bg-white border border-slate-200 p-4 rounded-xl flex items-center justify-between text-xs text-slate-600 font-semibold">
+                        <span>#배리어프리_맵핑</span>
+                        <span>#장애인_문화권보장</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Road Map Timeline Section -->
+    <section id="timeline" class="py-20 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-100 mb-2">
+                    ANNUAL ROADMAP
+                </span>
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight sm:text-4xl">
+                    🗓️ 쉼 없는 혁신의 여정, 연간 로드맵
+                </h2>
+                <p class="mt-4 text-base text-slate-600">
+                    공익 활동을 위해 계획된 정량적이고 전략적인 실행 타임라인 단계별 세부 사항입니다.
+                </p>
+            </div>
+
+            <!-- Flat Styled Vertical Timeline -->
+            <div class="relative border-l-2 border-slate-200 ml-4 md:ml-32 space-y-12 pb-8">
+                
+                <!-- Step 1 -->
+                <div class="relative pl-8 md:pl-12">
+                    <div class="absolute -left-[11px] top-1 w-5 h-5 rounded-full border-4 border-slate-50 bg-emerald-500"></div>
+                    <div class="hidden md:block absolute -left-36 top-0 w-28 text-right font-black text-slate-700 text-lg">
+                        03월 24일
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 max-w-3xl">
+                        <span class="md:hidden block mb-1 text-sm font-black text-emerald-600">03월 24일</span>
+                        <h4 class="font-bold text-lg text-slate-900">
+                            🎤 1단계 : 지식 네트워크 포럼 개최
+                        </h4>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-600">
+                            <strong>주제 : "기술·데이터 활용 공익활동의 방향과 사례"</strong><br>
+                            국내외 실무자 및 사회 활동가들이 한데 모여 정보 기술을 공익의 영역에 아름답게 녹여내기 위한 학술적, 실무적 기준을 세웠습니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative pl-8 md:pl-12">
+                    <div class="absolute -left-[11px] top-1 w-5 h-5 rounded-full border-4 border-slate-50 bg-teal-500"></div>
+                    <div class="hidden md:block absolute -left-36 top-0 w-28 text-right font-black text-slate-700 text-lg">
+                        06월 13일
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 max-w-3xl">
+                        <span class="md:hidden block mb-1 text-sm font-black text-teal-600">06월 13일</span>
+                        <h4 class="font-bold text-lg text-slate-900">
+                            💻 시민·활동가 데이터톤(Datathon)
+                        </h4>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-600">
+                            &lt;AI와 지금, 데이터톤&gt;에서는 AI 시대에 사람들이 겪는 관계와 외로움의 감각의 변화, 일터에서 겪는 변화, 보이지 않는 환경 비용처럼 삶의 현장에서 드러나는 변화의 흔적을 살펴보았습니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative pl-8 md:pl-12">
+                    <div class="absolute -left-[11px] top-1 w-5 h-5 rounded-full border-4 border-slate-50 bg-blue-500"></div>
+                    <div class="hidden md:block absolute -left-36 top-0 w-28 text-right font-black text-slate-700 text-lg">
+                        연중 집중
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 max-w-3xl">
+                        <span class="md:hidden block mb-1 text-sm font-black text-blue-600">연중 집중</span>
+                        <h4 class="font-bold text-lg text-slate-900">
+                            📁 3단계 : 정밀 기획 / 지원 공모 사업
+                        </h4>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-600">
+                            <strong>기획사업</strong> : '수리권' 의제 확립 집중 지원 (고치맵 등)<br>
+                            <strong>공모사업</strong> : 엄정한 외부 전문가 심사로 최종 선발된 3개 우수 실행 팀에게 집중 멘토링과 종합 인큐베이팅 지원을 제공합니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative pl-8 md:pl-12">
+                    <div class="absolute -left-[11px] top-1 w-5 h-5 rounded-full border-4 border-slate-50 bg-purple-500"></div>
+                    <div class="hidden md:block absolute -left-36 top-0 w-28 text-right font-black text-slate-700 text-lg">
+                        10월 (예정)
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 max-w-3xl">
+                        <span class="md:hidden block mb-1 text-sm font-black text-purple-600">10월 (예정)</span>
+                        <h4 class="font-bold text-lg text-slate-900">
+                            🗣️ 4단계 : 성과공유 포럼 개최
+                        </h4>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-600">
+                            장기 과제를 거쳐 발굴해 낸 결과물과 정제된 공익데이터베이스를 전 사회에 정식 개방하고, 동료 단체와 공익 생태계에 유기적인 활력을 이식합니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="relative pl-8 md:pl-12">
+                    <div class="absolute -left-[11px] top-1 w-5 h-5 rounded-full border-4 border-slate-50 bg-rose-500"></div>
+                    <div class="hidden md:block absolute -left-36 top-0 w-28 text-right font-black text-slate-700 text-lg">
+                        향후 계획
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 max-w-3xl">
+                        <span class="md:hidden block mb-1 text-sm font-black text-rose-600">향후 계획</span>
+                        <h4 class="font-bold text-lg text-slate-900">
+                            🏛️ 5단계 : 서울시 공식 정책 제안
+                        </h4>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-600">
+                            단순 일회성 봉사에 머무르지 않고, 가치를 담아낸 데이터를 가공하여 실제 서울특별시 조례 입법 제안이나 행정 정책 방향성에 영구적인 이정표 역할을 하도록 제안합니다.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Expected Effects / Impact Section -->
+    <section id="impact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-100 mb-2">
+                    FUTURE VISION
+                </span>
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight sm:text-4xl">
+                    🎯 우리가 그리는 사회적 영향력
+                </h2>
+                <p class="mt-4 text-base text-slate-600">
+                    기데활공 사업이 단단하게 뿌리내릴 때 우리 서울시에 찾아올 네 가지 사회적 시너지입니다.
+                </p>
+            </div>
+
+            <!-- Impact Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Pillar 1 -->
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-emerald-500 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="text-2xl font-black text-emerald-600 mb-4">01</div>
+                        <h4 class="font-bold text-base text-slate-900 mb-2">공익단체 디지털 혁신 역량</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            수공업적 작업에 의존하던 시민 단체들이 테크 역량을 내재화하여 데이터 중심의 자생력을 갖추도록 전방위 교육을 진행합니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-emerald-500 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="text-2xl font-black text-emerald-600 mb-4">02</div>
+                        <h4 class="font-bold text-base text-slate-900 mb-2">사회 혁신 인지도 광범위 확장</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            조금은 낯설었던 공익데이터, 시민 기술 활용의 문턱을 대폭 낮춰 모든 연령층의 시민들이 상시적으로 문제 제기에 발을 디딜 기회를 줍니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-emerald-500 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="text-2xl font-black text-emerald-600 mb-4">03</div>
+                        <h4 class="font-bold text-base text-slate-900 mb-2">체계화된 민관협치 공식 프레임</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            정부와 공익 단체가 평등한 파트너로서 협의를 도출해 내는 투명하고 선진적인 형태의 거버넌스 성공 궤적을 완성해 나갑니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pillar 4 -->
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-emerald-500 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="text-2xl font-black text-emerald-600 mb-4">04</div>
+                        <h4 class="font-bold text-base text-slate-900 mb-2">타 지자체 선도 롤모델 마련</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            리딩 메가시티 서울특별시만의 가공 노하우와 행정 연계 매뉴얼을 프로토타입화하여 전국 주요 광역단체로 정교히 확산시킵니다.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Call to Action Banner (Flat design transformation) -->
+            <div class="mt-16 bg-slate-900 rounded-3xl p-8 sm:p-12 text-center text-white">
+                <div class="max-w-2xl mx-auto space-y-5">
+                    <h3 class="text-2xl sm:text-3xl font-black">공익활동의 영리한 날개, 함께 달아주세요.</h3>
+                    <p class="text-slate-400 text-sm sm:text-base">
+                        서울시공익활동지원센터는 언제나 시민과 단체들의 혁신적인 기술 활용 아이디어를 뜨겁게 응원하며 기다립니다.
+                    </p>
+                    <div class="pt-2">
+                        <a href="#interactive-recipe" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 font-bold text-white transition-all text-sm">
+                            체험형 믹서로 돌아가기 &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-800 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+            <div class="flex flex-col sm:flex-row justify-between items-center border-b border-slate-800 pb-8 mb-8">
+                <div class="mb-4 sm:mb-0">
+                    <h3 class="text-white text-lg font-black tracking-tight">서울시공익활동지원센터</h3>
+                    <p class="text-xs text-slate-500 mt-1">기술·데이터 활용 공익활동 지원사업 '기.데.활.공'</p>
+                </div>
+                <div class="flex space-x-6 text-sm">
+                    <a href="#" class="hover:text-white transition-colors">이용약관</a>
+                    <a href="#" class="hover:text-white transition-colors">개인정보처리방침</a>
+                    <a href="#" class="hover:text-white transition-colors">센터 홈페이지</a>
+                </div>
+            </div>
+            <p class="text-xs text-slate-500 text-center">
+                &copy; 2026 서울시공익활동지원센터. All rights reserved. 본 웹페이지는 시민 기술·데이터 기반 플랫폼 소개를 돕기 위해 구현되었습니다.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Custom JS to power Interactive Bowl Mixing -->
+    <script>
+        // State variables
+        let isTechPoured = false;
+        let citizenSpoons = 0;
+        const maxCitizenSpoons = 5;
+        let pppSpoonAdded = false;
+
+        // Dom Elements
+        const btnPourTech = document.getElementById('btn-pour-tech');
+        const btnAddCitizen = document.getElementById('btn-add-citizen');
+        const btnAddPpp = document.getElementById('btn-add-ppp');
+        const btnResetRecipe = document.getElementById('btn-reset-recipe');
+
+        const badgeIng1 = document.getElementById('ing1-badge');
+        const badgeIng2 = document.getElementById('ing2-badge');
+        const badgeIng3 = document.getElementById('ing3-badge');
+
+        const pourStream = document.getElementById('pour-stream');
+        const liquidTech = document.getElementById('liquid-tech');
+        const liquidCitizen = document.getElementById('liquid-citizen');
+        const liquidPpp = document.getElementById('liquid-ppp');
+
+        const creatorEyesDefault = document.getElementById('eyes-default');
+        const creatorEyesHappy = document.getElementById('eyes-happy');
+        const mouthState = document.getElementById('mouth-state');
+
+        const recipeCompleteMsg = document.getElementById('recipe-complete-msg');
+        const recipeProgressMsg = document.getElementById('recipe-progress-msg');
+
+        function updateUIState() {
+            // Check milestones to change creator expressions
+            const totalActions = (isTechPoured ? 1 : 0) + (citizenSpoons > 0 ? 1 : 0) + (pppSpoonAdded ? 1 : 0);
+            
+            if (totalActions === 1) {
+                mouthState.setAttribute('d', 'M95,100 Q100,105 105,100'); // small smile
+            } else if (totalActions === 2) {
+                mouthState.setAttribute('d', 'M92,100 Q100,110 108,100'); // big smile
+            } else if (totalActions === 3 && citizenSpoons === maxCitizenSpoons && pppSpoonAdded) {
+                // Completed State
+                creatorEyesDefault.classList.add('hidden');
+                creatorEyesHappy.classList.remove('hidden');
+                mouthState.setAttribute('d', 'M90,98 Q100,118 110,98'); // giant open smile
+                
+                recipeCompleteMsg.classList.remove('hidden');
+                recipeCompleteMsg.classList.remove('scale-95');
+                recipeCompleteMsg.classList.add('scale-100');
+                recipeProgressMsg.classList.add('hidden');
+            } else {
+                // Default State
+                creatorEyesDefault.classList.remove('hidden');
+                creatorEyesHappy.classList.add('hidden');
+                mouthState.setAttribute('d', 'M95,100 L105,100');
+                
+                recipeCompleteMsg.classList.add('hidden');
+                recipeProgressMsg.classList.remove('hidden');
+            }
+        }
+
+        // Action 1: Pour Tech
+        btnPourTech.addEventListener('click', () => {
+            if (isTechPoured) return;
+            
+            // Visual Animation of Pouring
+            pourStream.style.transform = 'scaleY(1)';
+            btnPourTech.disabled = true;
+            btnPourTech.classList.add('opacity-50', 'cursor-not-allowed');
+
+            setTimeout(() => {
+                pourStream.style.transform = 'scaleY(0)';
+                isTechPoured = true;
+                liquidTech.classList.remove('opacity-0');
+                liquidTech.classList.add('opacity-80');
+                badgeIng1.innerText = '완료 (와르르 쏟음!)';
+                badgeIng1.className = 'text-xs bg-rose-100 text-rose-800 px-2.5 py-0.5 rounded-full font-medium';
+                updateUIState();
+            }, 600);
+        });
+
+        // Action 2: Add Citizen Spoons
+        btnAddCitizen.addEventListener('click', () => {
+            if (citizenSpoons >= maxCitizenSpoons) return;
+
+            citizenSpoons++;
+            badgeIng2.innerText = `${citizenSpoons}/${maxCitizenSpoons} 스푼`;
+            
+            // Incrementally reveal/brighten green liquid
+            liquidCitizen.classList.remove('opacity-0');
+            liquidCitizen.style.opacity = (citizenSpoons / maxCitizenSpoons) * 0.9;
+
+            if (citizenSpoons === maxCitizenSpoons) {
+                btnAddCitizen.disabled = true;
+                btnAddCitizen.classList.add('opacity-50', 'cursor-not-allowed');
+                badgeIng2.className = 'text-xs bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-full font-medium';
+            }
+            updateUIState();
+        });
+
+        // Action 3: Add PPP
+        btnAddPpp.addEventListener('click', () => {
+            if (pppSpoonAdded) return;
+
+            pppSpoonAdded = true;
+            liquidPpp.classList.remove('opacity-0');
+            liquidPpp.classList.add('opacity-80');
+
+            btnAddPpp.disabled = true;
+            btnAddPpp.classList.add('opacity-50', 'cursor-not-allowed');
+            badgeIng3.innerText = '완료 (1스푼)';
+            badgeIng3.className = 'text-xs bg-blue-100 text-blue-800 px-2.5 py-0.5 rounded-full font-medium';
+            
+            updateUIState();
+        });
+
+        // Reset everything
+        btnResetRecipe.addEventListener('click', () => {
+            isTechPoured = false;
+            citizenSpoons = 0;
+            pppSpoonAdded = false;
+
+            btnPourTech.disabled = false;
+            btnPourTech.classList.remove('opacity-50', 'cursor-not-allowed');
+            btnAddCitizen.disabled = false;
+            btnAddCitizen.classList.remove('opacity-50', 'cursor-not-allowed');
+            btnAddPpp.disabled = false;
+            btnAddPpp.classList.remove('opacity-50', 'cursor-not-allowed');
+
+            badgeIng1.innerText = '대기 중';
+            badgeIng1.className = 'text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full font-medium';
+            badgeIng2.innerText = `0/${maxCitizenSpoons} 스푼`;
+            badgeIng2.className = 'text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full font-medium';
+            badgeIng3.innerText = '0/1 스푼';
+            badgeIng3.className = 'text-xs bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full font-medium';
+
+            liquidTech.classList.add('opacity-0');
+            liquidTech.classList.remove('opacity-80');
+            
+            liquidCitizen.classList.add('opacity-0');
+            liquidCitizen.style.opacity = 0;
+
+            liquidPpp.classList.add('opacity-0');
+            liquidPpp.classList.remove('opacity-80');
+
+            updateUIState();
+        });
+    </script>
+</body>
+</html>
